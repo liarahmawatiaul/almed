@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ALMED</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ALMED">
+<meta name="theme-color" content="#14502a">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+html,body{margin:0;height:100%;background:#14502a}
+body{box-sizing:border-box;padding-top:env(safe-area-inset-top)}
+iframe{border:0;width:100%;height:100%;background:#fdfbe8}
+</style>
+</head>
+<body>
+<iframe id="app" title="ALMED"></iframe>
+<script>
+// GANTI dengan URL web app Anda (berakhiran /exec)
+const URL_APLIKASI = 'https://script.google.com/macros/s/AKfycbz6vTeNA48a75vpYNfLD4levrOV7l8pL2fNNGLYIsNZgXL2jANbtskTae5m04SGNiSlqw/exec';
+document.getElementById('app').src = URL_APLIKASI;
+</script>
+</body>
+</html>
